@@ -4,3 +4,9 @@ data/
 __pycache__/
 *.pyc
 .DS_Store
+.ollama-models/
+.uv-cache/
+.stage3-private/
+outputs/stage3*/
+outputs/section9/
+qwen_agent_output/

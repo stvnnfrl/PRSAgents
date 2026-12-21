@@ -1,5 +1,10 @@
 # Stage 3 AI agent refinement with Ollama and Qwen
 
+The course protocol below describes the original starter. Our team uses
+`qwen_prs_agent.py` for three-fold training CV, including with the tutorial
+command. `run_stage3.py` runs both controllers and records
+their results. Use a fresh `--out` directory after changing the prompt.
+
 Build an LLM agent that autonomously proposes, evaluates, and refines MoEPRS. Use **Qwen through a local Ollama server**. The model interprets diagnostics and chooses experiments; your Python tools fit models, enforce the budget, and return evidence. Students completing Stage 3 must use an actual LLM controller. A rule-based controller or grid search is used only as a comparison.
 
 Ollama and the local Qwen model require **no paid subscription or API key** for this workflow. Download the software, Python packages, and model once; inference then runs on your computer. You need sufficient memory, disk space, and time. Run the setup check early and contact the instructor if your hardware cannot complete it. Do not use an Ollama cloud model for the required runs.
